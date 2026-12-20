@@ -6,13 +6,18 @@
     "game_no": "350133",
     "game_name": "排列5",
     "records": 500,
-    "latest_issue": "26339",
-    "latest_date": "2026-12-19",
+    "latest_issue": "26340",
+    "latest_date": "2026-12-20",
     "status": "mirror fetch (mirror 与官方历史数据逐条校验通过)",
     "verification": "与本地官方数据重叠 499 期，号码/日期不一致 0 条",
     "note": "号码为五位开奖号码字符串（保留前导零）；按期号新→旧排序"
   },
   "draws": [
+    {
+      "period": "26340",
+      "date": "2026-12-20",
+      "number": "85734"
+    },
     {
       "period": "26339",
       "date": "2026-12-19",
@@ -2507,11 +2512,6 @@
       "period": "25192",
       "date": "2025-07-21",
       "number": "68357"
-    },
-    {
-      "period": "25191",
-      "date": "2025-07-20",
-      "number": "66940"
     }
   ]
 }
